@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "larzcsv"
+version = "0.1.0"
+description = "Friendly CSV - parse to dicts, catch ragged rows, summarize columns, zero third-party deps"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "larz-scripter" }]
+keywords = ["csv", "parsing", "data", "education", "learn-to-code", "tabular", "summarize", "zero-dependency", "pure-python"]
+classifiers = ["Development Status :: 4 - Beta","Intended Audience :: Developers","License :: OSI Approved :: MIT License","Programming Language :: Python :: 3","Programming Language :: Python :: 3.8","Programming Language :: Python :: 3.9","Programming Language :: Python :: 3.10","Programming Language :: Python :: 3.11","Programming Language :: Python :: 3.12","Programming Language :: Python :: 3.13","Topic :: Software Development :: Libraries :: Python Modules"]
+dependencies = []
+[project.urls]
+Homepage = "https://github.com/larz-scripter/larzcsv"
+Repository = "https://github.com/larz-scripter/larzcsv"
+Issues = "https://github.com/larz-scripter/larzcsv/issues"
+[tool.setuptools]
+packages = ["larzcsv"]
